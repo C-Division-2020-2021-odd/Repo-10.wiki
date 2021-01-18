@@ -30,8 +30,14 @@ In pop-up or automatic toasters, a single vertical piece of bread is dropped int
   
 
 # History:
-The first electric bread toaster was invented by Alan MacMasters in Edinburgh, Scotland in 1893.`br`
-Before the advancement of the electric toaster, cut bread was toasted by setting it in a metal outline or on a long-handled toasting-fork and holding it close a fire or over a kitchen flame broil. Utensils for toasting bread over open blazes showed up within the early 19th century, counting enriching executes made from created iron.`br`
-The essential specialized issue in toaster improvement at the turn of the 20th century was the improvement of a warming component which would be able to support rehashed warming to red-hot temperatures without breaking or getting to be as well fragile.
+* The first electric bread toaster was invented by Alan MacMasters in Edinburgh, Scotland in 1893.
+* Before the advancement of the electric toaster, cut bread was toasted by setting it in a metal outline or on a long-handled toasting-fork and holding it close a fire or over a kitchen flame broil. Utensils for toasting bread over open blazes showed up within the early 19th century, counting enriching executes made from created iron.
+* The essential specialized issue in toaster improvement at the turn of the 20th century was the improvement of a warming component which would be able to support rehashed warming to red-hot temperatures without breaking or getting to be as well fragile.
+* The issue of the warming component was solved in 1905 by Albert Marsh, who outlined an combination of nickel and chromium, which came to be known as Nichrome. 
+* The first  patent application for an electric toaster was recorded by George Schneider of the American Electrical Heater Company of Detroit in collaboration with Marsh. One of the main applications that the Hoskins organization had considered for its Chromel wire was for use in toaster ovens, however the organization at last deserted such endeavors, to focus on making simply the wire itself.
+*** The first commercially successful electric toaster was introduced by General Electric in 1909.  **
+
+
+
 
 
