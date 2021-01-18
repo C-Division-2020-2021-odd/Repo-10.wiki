@@ -26,4 +26,4 @@ In pop-up or automatic toasters, a single vertical piece of bread is dropped int
 ## Applications of biscuit sandwich making machine 
 1. It is used in hotels,cafes and restaurants for the more convince and fast delivery.
 2. It is also used in sandwich making factories for large scale production.
-3.It also used in homes,office's and canteens.
+3. It also used in homes,office's and canteens.
