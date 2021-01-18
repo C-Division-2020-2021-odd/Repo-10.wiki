@@ -41,6 +41,8 @@ In 1913,the Copeman Electric Stove Company presented a toaster oven with a progr
 
 The automatic pop-up toaster, which ejects the toast after toasting it, was first patented by Charles Strite in 1921.
 
+### Toasting technology after the 1940s
+
 
 
 
