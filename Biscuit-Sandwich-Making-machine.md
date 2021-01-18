@@ -35,7 +35,12 @@ In pop-up or automatic toasters, a single vertical piece of bread is dropped int
 * The essential specialized issue in toaster improvement at the turn of the 20th century was the improvement of a warming component which would be able to support rehashed warming to red-hot temperatures without breaking or getting to be as well fragile.
 * The issue of the warming component was solved in 1905 by Albert Marsh, who outlined an combination of nickel and chromium, which came to be known as Nichrome. 
 * The first  patent application for an electric toaster was recorded by George Schneider of the American Electrical Heater Company of Detroit in collaboration with Marsh. One of the main applications that the Hoskins organization had considered for its Chromel wire was for use in toaster ovens, however the organization at last deserted such endeavors, to focus on making simply the wire itself.
-*** The first commercially successful electric toaster was introduced by General Electric in 1909.  **
+* The first commercially successful electric toaster was introduced by General Electric in 1909.  
+### Dual-side toasting and automated pop-up technologies
+In 1913,the Copeman Electric Stove Company presented a toaster oven with a programmed bread turner. Before this, electric toaster ovens cooked bread on one side. Copeman's toaster oven turned the bread around without contacting it. 
+
+The automatic pop-up toaster, which ejects the toast after toasting it, was first patented by Charles Strite in 1921.
+
 
 
 
