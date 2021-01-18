@@ -23,4 +23,7 @@ A pie iron—also called pudgy pie iron, sandwich toaster, snackwicher, jaffle i
 
 In pop-up or automatic toasters, a single vertical piece of bread is dropped into a slot on the top of the toaster. A lever on the side of the toaster is pressed down, lowering the bread into the toaster and activating the heating elements. The length of the toasting cycle (and therefore the degree of toasting) is adjustable via a lever, knob, or series of pushbuttons, and when an internal device determines that the toasting cycle is complete, the toaster turns off and the toast pops up out of the slots.
 
-# History:
+## Applications of biscuit sandwich making machine 
+1. It is used in hotels,cafes and restaurants for the more convince and fast delivery.
+2. It is also used in sandwich making factories for large scale production.
+3.It also used in homes,office's and canteens.
