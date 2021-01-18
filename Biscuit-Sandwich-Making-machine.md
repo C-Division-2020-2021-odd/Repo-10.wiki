@@ -42,6 +42,12 @@ In 1913,the Copeman Electric Stove Company presented a toaster oven with a progr
 The automatic pop-up toaster, which ejects the toast after toasting it, was first patented by Charles Strite in 1921.
 
 ### Toasting technology after the 1940s
+By the middle of the 20th century, toasters featured automatic toast lowering and raising, without the need to operate levers. The Sunbeam Radiant Control toaster models use the mechanically multiplied thermal expansion of the resistance wire in the center element assembly to lower the bread; the inserted slice of bread trips a lever switch to activate the heating elements, and their thermal expansion is harnessed to lower the bread.
+
+When the toast is done, as determined by a small bimetallic sensor actuated by the heat passing through the toast, the heaters are shut off and the pull-down mechanism returns to its room-temperature position, slowly raising the finished toast. This sensing of the heat passing through the toast means that regardless of the type of bread or its initial temperature, the bread is always toasted to the same consistency.
+
+
+
 
 
 
