@@ -1,8 +1,8 @@
 # Problem defination
 ## Need statement:
-Making of semi-automatic biscuit-sandwich making machine
+_Making of semi-automatic biscuit-sandwich making machine_
 
-## Question and answers
+## _1. Question and answers_
 
 Table 1: Questions and answers
 
@@ -21,7 +21,7 @@ Table 1: Questions and answers
 |11.|Types of sandwiches|maximum 2|Constraint|  
 |12.|What other features can be expected?|Will be able to sense the sandwiches, notify after completion of one round|Function|
 
- ##  **Basic survey and requirements**
+ ##  _2.  Basic survey and requirements_
 
   Table 2: Observation from a literature survey
 |SL no.|Observation from survey|Requirements|
@@ -33,7 +33,7 @@ Table 1: Questions and answers
 |5.|Materials to be used|materials should be non toxic and light weight|
 |6.|Ingridents used|biscuit,cheese,slices of tomato,onion,capsicum , pepper and mayonnaise|
  
-##  **Identifying client's objectives** 
+##  _3. Identifying client's objectives_ 
     
    Table 3: Objectives identified 
      
@@ -44,7 +44,7 @@ Table 1: Questions and answers
  |3.|Machine should be child safety lock|
  |4.|Machine shouid be hygienic and user friendly|
 
-## **Identify constraints**
+## _4. Identify constraints_
 
 Table 4: Identified constraints
 
@@ -58,7 +58,7 @@ Table 4: Identified constraints
 |6.|Machine should take less than 5 minutes to complete one cycle|
 |7.|Total number of sandwiches produced should be atleast 2|
 
-## **Establish functions**
+## _5. Establish functions_
 
 Table 5: Identified functions
 
@@ -68,5 +68,5 @@ Table 5: Identified functions
 |2.|Notifies when ingredients are empty, when the process is completed|
 |3.|Needs manual cleaning|
 
-## Problem definition -
-Design a semi-automatic biscuit sandwich making machine, which is able to make sandwiches that are good enough to eat. the machine should be portable and user-friendly. Number of sandwiches prepared must be atleast 2, must work for atleast 8 to 10 cycles. The weight of the machine must not exceed 3 kg, and budget to make machine should not exceed Rs-4000/-. Machine should indicate the user when the process is completed, and must also indicate when the ingredients are above to get finished.   
+## _6. Problem definition -_
+_Design a semi-automatic biscuit sandwich making machine, which is able to make sandwiches that are good enough to eat. the machine should be portable and user-friendly. Number of sandwiches prepared must be atleast 2, must work for atleast 8 to 10 cycles. The weight of the machine must not exceed 3 kg, and budget to make machine should not exceed Rs-4000/-. Machine should indicate the user when the process is completed, and must also indicate when the ingredients are above to get finished._   
