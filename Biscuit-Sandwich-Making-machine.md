@@ -1,51 +1,41 @@
 # Biscuit-sandwich making machine
-##  Sandwich
- A sandwich is a food typically consisting of vegetables, sliced cheese or meat, placed on or between slices of bread, or more generally any dish wherein bread serves as a container or wrapper for another food type. Sandwiches are a popular type of lunch food, taken to work, school, or picnics to be eaten as part of a packed lunch. The bread may be plain or be coated with condiments, such as mayonnaise or mustard, to enhance its flavour and texture. As well as being homemade, sandwiches are also widely sold in restaurants and can be served hot or cold. There are both savoury sandwiches, such as deli meat sandwiches, and sweet sandwiches, such as a peanut butter and jelly sandwich.
+## 1. Biscuit sandwich
+  A sandwich cookie, also known as a sandwich biscuit, is a type of cookie made from two thin cookies with a filling between them. Many types of fillings are used, such as cream, ganache, buttercream, chocolate, cream cheese, jam, peanut butter, lemon curd, or ice cream. It is consumed during breakfast and brunch.
+ ## 2. Images of biscuit sandwiches
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsg2tkHTxP-MVaZj0lcNKryPaO9kjv8aJD0A&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-jj-IU2daoVemK5rIQbwJgiHioenHlGymMw&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhi89L9Ad9NFSpxtxkSLQNjG3vgzFMkKlklg&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTotMf3_OaKX8psumxpPUAiXRKCkHzaYWXs6A&usqp=CAU)
 
-## Major types of sandwich include:
-* Two slices of bread with other ingredients between
-* Two halves of a baguette or roll with other ingredients between
-* Club sandwich
-* Hero, hoagie, or submarine sandwich
-* Open-faced sandwich
-* Pocket sandwich
+## 3. Images of biscuit sandwich making machines
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyWHfjzu7WPBxO9k-LoxQTOdwkxG0Jb-nO5A&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEkNyg3hRBiR3ZZY4XbQwf-F6Yn_B8ld7HaA&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAV7qWnh1LscifExOrZrmS9kiUp0RN4_HOw&usqp=CAU)
+##  4. Major types of sandwich include:
+* Bourbon biscuit, thin rectangular dark chocolate–flavoured biscuits with a chocolate buttercream filling
+* Custard cream, creamy, custard-flavoured centre between flat biscuits
+* E.L. Fudge Cookies, butter-flavored shortbread cookies with a fudge creme filling
+* Hydrox, creme-filled chocolate sandwich cookie manufactured by Leaf Brands
+* Ice cream sandwich, frozen dessert consisting of ice cream between two wafers, cookies, or other similar biscuit
+* Chipwich, ice cream sandwich made of ice cream between two chocolate chip cookies and rolled in chocolate chips
+* Jammie Dodgers, shortbread with a raspberry or strawberry flavoured jam filling
 
-## Types of sandwich making machines
-### 1. Pie iron
- 
-![pie iron](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYNJXngwtGslWbGxmYsWbVkpolj05NvLk32g&usqp=CAU)
 
-A pie iron—also called pudgy pie iron, sandwich toaster, snackwicher, jaffle iron, or toastie iron—is a cooking appliance that consists of two hinged concave, round or square, cast iron or aluminium plates on long handles. Pie irons are used to heat, toast and seal a sandwich—typically called a toastie or a Breville consisting of two slices of bread enclosing a filling.
-
-### 2. Pop-up toasters
-
-![Pop-up toaster](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff/lossless-page1-375px-Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff.png)
-
-In pop-up or automatic toasters, a single vertical piece of bread is dropped into a slot on the top of the toaster. A lever on the side of the toaster is pressed down, lowering the bread into the toaster and activating the heating elements. The length of the toasting cycle (and therefore the degree of toasting) is adjustable via a lever, knob, or series of pushbuttons, and when an internal device determines that the toasting cycle is complete, the toaster turns off and the toast pops up out of the slots.
-
-## Applications of biscuit sandwich making machine 
+## 5. Applications of biscuit sandwich making machine 
 1. It is used in hotels,cafes and restaurants for the more convince and fast delivery.
 2. It is also used in sandwich making factories for large scale production.
 3. It also used in homes,office's and canteens.
   
 
-# History:
-* The first electric bread toaster was invented by Alan MacMasters in Edinburgh, Scotland in 1893.
-* Before the advancement of the electric toaster, cut bread was toasted by setting it in a metal outline or on a long-handled toasting-fork and holding it close a fire or over a kitchen flame broil. Utensils for toasting bread over open blazes showed up within the early 19th century, counting enriching executes made from created iron.
-* The essential specialized issue in toaster improvement at the turn of the 20th century was the improvement of a warming component which would be able to support rehashed warming to red-hot temperatures without breaking or getting to be as well fragile.
-* The issue of the warming component was solved in 1905 by Albert Marsh, who outlined an combination of nickel and chromium, which came to be known as Nichrome. 
-* The first  patent application for an electric toaster was recorded by George Schneider of the American Electrical Heater Company of Detroit in collaboration with Marsh. One of the main applications that the Hoskins organization had considered for its Chromel wire was for use in toaster ovens, however the organization at last deserted such endeavors, to focus on making simply the wire itself.
-* The first commercially successful electric toaster was introduced by General Electric in 1909.  
-### Dual-side toasting and automated pop-up technologies
-In 1913,the Copeman Electric Stove Company presented a toaster oven with a programmed bread turner. Before this, electric toaster ovens cooked bread on one side. Copeman's toaster oven turned the bread around without contacting it. 
+# 6. History:
+In 1882, the entrepreneur Jacob Loose bought a biscuit and candy company that would eventually be known as Sunshine Biscuits (after the company’s baking plant designs) and, in 1908, launched the biscuit sandwich known as Hydrox.
 
-The automatic pop-up toaster, which ejects the toast after toasting it, was first patented by Charles Strite in 1921.
+The name, they thought, would be reminiscent of the sunlight that glimmered through its factories, in addition to speaking to a basic purity of product.
+Long story short, it was a weird name for a cookie. But the cookie’s design, which was initially sold with an exotic “English biscuit” twist, was pretty interesting for its era: With an industrial press from a mold, the cookie took on the look of a flower.
 
-### Toasting technology after the 1940s
-By the middle of the 20th century, toasters featured automatic toast lowering and raising, without the need to operate levers. The Sunbeam Radiant Control toaster models use the mechanically multiplied thermal expansion of the resistance wire in the center element assembly to lower the bread; the inserted slice of bread trips a lever switch to activate the heating elements, and their thermal expansion is harnessed to lower the bread.
+And, for a minute, it felt like a game-changer for Sunshine Biscuits. Only it turned out, four years later, to also be a game-changer for Nabisco’s Oreo. Oreo was one of three cookies introduced by Nabisco on April 2, 1912, with the other two—the Mother Goose biscuit and the Veronese biscuit—now lost to history. Oreo, which the company described as, “two beautifully embossed chocolate-flavored wafers with a rich cream filling” survived.
 
-When the toast is done, as determined by a small bimetallic sensor actuated by the heat passing through the toast, the heaters are shut off and the pull-down mechanism returns to its room-temperature position, slowly raising the finished toast. This sensing of the heat passing through the toast means that regardless of the type of bread or its initial temperature, the bread is always toasted to the same consistency.
-
+The rest, as they say, is history. But while Oreo ascended to become something of a cultural touchstone, Hydrox retained its partisans, in part also because the slightly-more-bitter cookie was also kosher. The legacy of Sunshine Biscuits also didn’t suffer too badly, and Jacob Loose died a rich man.
 
 
 
