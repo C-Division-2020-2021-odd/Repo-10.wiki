@@ -13,12 +13,12 @@ Table 1: Questions and answers
 |3.|What should be the maximum weight of Machine?|Less than 3kgs|Constraint|
 |4.|What should be the Size of Machine?|Around 3cubic feet|Constraint|
 |5.|Should the machine be user friendly?|Yes|Objective|
-|6.|Number of sandwiches made at one time|5 sandwiches|Constraint|
+|6.|Number of sandwiches made at one time|2 sandwiches|Constraint|
 |7.|Duration for a single cycle|5 minutes|Function|
 |8.|Cost of each sandwich|Rupees 25|
 |9.|Process of cleaning|Manual|Function|
-|10.|Number of ingredients|8 items|Objective|
-|11.|Types of sandwiches|maximum 3|Constraint|  
+|10.|Number of ingredients|4 items|Objective|
+|11.|Types of sandwiches|maximum 2|Constraint|  
 |12.|What other features can be expected?|Will be able to sense the sandwiches, notify after completion of one round|Function|
 
  ##  **Basic survey and requirements**
@@ -28,8 +28,8 @@ Table 1: Questions and answers
 |------|-----------------------|------------|
 |1.|Weight of machine|machine should be less than then 3kg|
 |2.|Number of operations|the machine should be work for 10 attempts|
-|3.|Cost of machine|machine should have maximum budget less than 4 thousand|
-|4.|Number of sandwiches|minimum 5 pieces per cycle|
+|3.|Cost of machine|machine should have maximum budget less than Rs-4000/-|
+|4.|Number of sandwiches|minimum 2 pieces per cycle|
 |5.|Materials to be used|materials should be non toxic and light weight|
 |6.|Ingridents used|biscuit,cheese,slices of tomato,onion,capsicum , pepper and mayonnaise|
  
@@ -56,7 +56,7 @@ Table 4: Identified constraints
 |4.|Machine should be durable for 8 to 10 uses|
 |5.|Cost of the machine should be within Rs-4000|
 |6.|Machine should take less than 5 minutes to complete one cycle|
-|7.|Total number of sandwiches produced should be atleast 3|
+|7.|Total number of sandwiches produced should be atleast 2|
 
 ## **Establish functions**
 
@@ -67,3 +67,6 @@ Table 5: Identified functions
 |1.|Sandwiches made at one time|
 |2.|Notifies when ingredients are empty, when the process is completed|
 |3.|Needs manual cleaning|
+
+## Problem definition -
+Design a semi-automatic biscuit sandwich making machine, which is able to make sandwiches that are good enough to eat. the machine should be portable and user-friendly. Number of sandwiches prepared must be atleast 2, must work for atleast 8 to 10 cycles. The weight of the machine must not exceed 3 kg, and budget to make machine should not exceed Rs-4000/-. Machine should indicate the user when the process is completed, and must also indicate when the ingredients are above to get finished.   
