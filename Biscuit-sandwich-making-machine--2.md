@@ -68,5 +68,7 @@ Table 5: Identified functions
 |2.|Notifies when ingredients are empty, when the process is completed|
 |3.|Needs manual cleaning|
 
+## Function tree
+
 ## _6. Problem definition -_
 _Design a semi-automatic biscuit sandwich making machine, which is able to make sandwiches that are good enough to eat. the machine should be portable and user-friendly. Number of sandwiches prepared must be atleast 2, must work for atleast 8 to 10 cycles. The weight of the machine must not exceed 3 kg, and budget to make machine should not exceed Rs-4000/-. Machine should indicate the user when the process is completed, and must also indicate when the ingredients are above to get finished._   
