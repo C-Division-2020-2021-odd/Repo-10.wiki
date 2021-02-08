@@ -9,3 +9,4 @@
 ![design 4](https://user-images.githubusercontent.com/76832450/107254172-0f87e880-6a5d-11eb-821e-37638e83f629.jpg)
 
 ## 2. Morphological chart
+![Morphological chart](https://user-images.githubusercontent.com/76832450/107262323-69d97700-6a66-11eb-9d23-7e1a456a6dd3.png)
