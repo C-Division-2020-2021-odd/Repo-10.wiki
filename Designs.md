@@ -2,5 +2,6 @@
 ### Design 1
 ![Design 1](https://user-images.githubusercontent.com/76832450/107253555-7062f100-6a5c-11eb-88d9-9bd3874ddb8e.jpg)
 ### Design 2
-
+![design 2](https://user-images.githubusercontent.com/76832450/107254019-e7988500-6a5c-11eb-8b66-19091af2ea30.jpg)
+### Design 3
 
