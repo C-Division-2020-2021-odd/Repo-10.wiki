@@ -75,3 +75,20 @@ Table 5: Identified functions
 ![ft2](https://user-images.githubusercontent.com/76832450/106629872-4cf1ff00-65a1-11eb-9e8d-753fe8d45aaf.png)
 ## _8. Problem definition -_
 _Design a semi-automatic biscuit sandwich making machine, which is able to make sandwiches that are good enough to eat. the machine should be portable and user-friendly. Number of sandwiches prepared must be atleast 2, must work for atleast 8 to 10 cycles. The weight of the machine must not exceed 3 kg, and budget to make machine should not exceed Rs-4000/-. Machine should indicate the user when the process is completed, and must also indicate when the ingredients are above to get finished._   
+## _Pugh chart_
+Assign weightage for the stated objectives
+|Sl.no|Objectives|Weightage|
+|-----|----------|---------|
+|1.|Ease of use|8|
+|2.|Safety|10|
+|3.|Portability|5|
+|4.|Use of standard parts|7|
+|5.|Price|8|
+
+|Sl.no|Objectives|Weightage|Model 1|Model 2|Model 3|Model 4|
+|-----|----------|---------|-------|-------|-------|-------|
+|1.|Ease of use|8|
+|2.|Safety|10|
+|3.|Portability|5|
+|4.|Use of standard parts|7|
+|5.|Price|8|
