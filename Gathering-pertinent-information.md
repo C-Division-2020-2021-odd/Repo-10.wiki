@@ -87,8 +87,57 @@ Assign weightage for the stated objectives
 
 |Sl.no|Objectives|Weightage|Model 1|Model 2|Model 3|Model 4|
 |-----|----------|---------|-------|-------|-------|-------|
-|1.|Ease of use|8|
-|2.|Safety|10|
-|3.|Portability|5|
-|4.|Use of standard parts|7|
-|5.|Price|8|
+|1.|Ease of use|8|++|+|++|datum|
+|2.|Safety|10|+|+|++|datum|
+|3.|Portability|5|-|-|+|datum|
+|4.|Use of standard parts|7|+|++|+|datum|
+|5.|Price|8|+|-|+|datum|
+|6.|+ve score||41|32|56|datum|
+|7.|-ve score||5|10|0|datum|
+|8.|Total||36|22|56|datum|
+### The selected design after proper evaluation is Design 3
+
+### Design 1 
+1. Ease of use - It can be operated easily as no manual work is necessary.
+
+2. Safety - It is safely operated machine.
+
+3. Portability - It cannot be moved easily.
+
+4. Use of standard materials - Machine is manufactured from good quality materials.
+
+5. Price - It is bit pricy.
+
+### Design 2
+1. Ease of use - It cannot be operated easily as some amount of manual work is necessary.
+
+2. Safety - It is safely operated machine.
+
+3. Portability - It cannot be moved.
+
+4. Use of standard materials - Machine is manufactured from standard materials.
+
+5. Price - It is pricy.
+
+### Design 3
+1. Ease of use - It can be operated easily as no manual work is necessary.
+
+2. Safety - It is safely operated machine.
+
+3. Portability - It can be moved easily.
+
+4. Use of standard materials - Machine is manufactured from standard quality materials.
+
+5. Price - It is not costly.
+
+### Design 4
+1. Ease of use - It needs to be operated manually.
+
+2. Safety - It is safely operated machine.
+
+3. Portability - It can be moved easily.
+
+4. Use of standard materials - Machine is manufactured from good quality materials.
+
+5. Price - It is of reasonable price.
+
