@@ -90,54 +90,55 @@ Assign weightage for the stated objectives
 |1.|Ease of use|8|++|+|++|datum|
 |2.|Safety|10|+|+|++|datum|
 |3.|Portability|5|-|-|+|datum|
-|4.|Use of standard parts|7|+|++|+|datum|
-|5.|Price|8|+|-|+|datum|
-|6.|+ve score||41|32|56|datum|
-|7.|-ve score||5|10|0|datum|
-|8.|Total||36|22|56|datum|
-### The selected design after proper evaluation is Design 3
+|4.|Use of standard parts|7|+|++|++|datum|
+|5.|Price|8|+|+|++|datum|
+|6.|+ve score||41|40|71|datum|
+|7.|-ve score||-5|-5|0|datum|
+|8.|Total||36|35|71|datum|
 
-### Design 1 
-1. Ease of use - It can be operated easily as no manual work is necessary.
+## The selected design after proper evaluation is Design 3
 
-2. Safety - It is safely operated machine.
+### Design 1
+1.Ease of use - It is easy to use as only the switch needs to be operated properly.
 
-3. Portability - It cannot be moved easily.
+2.Safety - It is very safe as no manual work is involved in the process.
 
-4. Use of standard materials - Machine is manufactured from good quality materials.
+3.Portability - It is not easily movable.
 
-5. Price - It is bit pricy.
+4.Use of standard parts - Parts used in the machine are standard parts.
+
+5.Price - The machine is bit pricy.
 
 ### Design 2
-1. Ease of use - It cannot be operated easily as some amount of manual work is necessary.
+1.Ease of use - It is hard to use as the design is complicated.
 
-2. Safety - It is safely operated machine.
+2.Safety - It is very safe as no manual work is involved in the process.
 
-3. Portability - It cannot be moved.
+3.Portability - It is not easily movable.
 
-4. Use of standard materials - Machine is manufactured from standard materials.
+4.Use of standard parts - Parts used in the machine are fully standard parts.
 
-5. Price - It is pricy.
+5.Price - The machine is pricy.
 
 ### Design 3
-1. Ease of use - It can be operated easily as no manual work is necessary.
+1.Ease of use - It is easy to use as only the switch needs to be operated.
 
-2. Safety - It is safely operated machine.
+2.Safety - It is very safe as no manual work is involved in the process.
 
-3. Portability - It can be moved easily.
+3.Portability - It is movable.
 
-4. Use of standard materials - Machine is manufactured from standard quality materials.
+4.Use of standard parts - Parts used in the machine are of good quality.
 
-5. Price - It is not costly.
+5.Price - The machine is also pricy.
 
 ### Design 4
-1. Ease of use - It needs to be operated manually.
+1.Ease of use - It is hard to use as it requires continuous operation.
 
-2. Safety - It is safely operated machine.
+2.Safety - It is safe but some manual work is involved in the process.
 
-3. Portability - It can be moved easily.
+3.Portability - It is easily movable.
 
-4. Use of standard materials - Machine is manufactured from good quality materials.
+4.Use of standard parts - Parts use in the machine are standard parts.
 
-5. Price - It is of reasonable price.
+5.Price - The machine is bit pricy.
 
