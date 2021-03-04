@@ -17,5 +17,8 @@
 ## 4.2 Top view
 ![Top view](https://user-images.githubusercontent.com/76832450/110019671-bd31a300-7d4e-11eb-809a-149e04739c07.png)
 
+## 4.3 Front view
+![Front view](https://user-images.githubusercontent.com/76832450/110019679-befb6680-7d4e-11eb-955f-70b6b15026fe.png)
+
 
 
