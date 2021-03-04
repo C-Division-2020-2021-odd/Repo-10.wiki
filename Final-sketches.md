@@ -1,10 +1,17 @@
-# Circuit diagram
+# 1. Circuit diagram
 
 ![Circuit diagram](https://user-images.githubusercontent.com/76832450/110018700-92931a80-7d4d-11eb-96d7-26dd4853305d.jpeg)
 
-# Requirements chart
+# 2. Requirements chart
 
 ![Requirements chart](https://user-images.githubusercontent.com/76832450/110018959-e3a30e80-7d4d-11eb-87b7-ee74fd118bf7.jpeg)
 
-# Flowchart
+# 3. Flowchart
+
+![Flowchart](https://user-images.githubusercontent.com/76832450/110019272-472d3c00-7d4e-11eb-8303-4c146db2dabc.png)
+
+# 4. 3-D model
+## 4.1 Corner view
+
+
 
