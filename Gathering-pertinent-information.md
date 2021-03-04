@@ -142,7 +142,7 @@ Assign weightage for the stated objectives
 
 5.Price - The machine is bit pricy.
 
-### CIRCUIT DIAGRAM
+
 
 
 
