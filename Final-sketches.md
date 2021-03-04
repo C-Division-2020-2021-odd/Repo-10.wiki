@@ -12,6 +12,10 @@
 
 # 4. 3-D model
 ## 4.1 Corner view
+![3D model](https://user-images.githubusercontent.com/76832450/110019647-b6a32b80-7d4e-11eb-96ff-1e0cccd205b9.png)
+
+## 4.2 Top view
+
 
 
 
